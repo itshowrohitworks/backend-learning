@@ -1,7 +1,18 @@
 # Another file to import the calculator module:
-from calculator import add, subtract, multiply, divide
+import calculator
 
-print(add(1, 2))
-print(subtract(1, 2))
-print(multiply(1, 2))
-print(divide(1, 2))
+
+def main() -> None:
+    result_add = calculator.add(10, 20)
+    result_subtract = calculator.subtract(30, 10)
+    result_multiply = calculator.multiply(10, 20)
+    result_divide = calculator.divide(10, 20)
+
+    print("Addition:", result_add)
+    print("Subtraction:", result_subtract)
+    print("Multiplication:", result_multiply)
+    print("Division:", result_divide)
+
+
+if __name__ == "__main__":
+    main()
